@@ -1,0 +1,5 @@
+/* optional to have separate css file, Since it is only style we can reuse from App.module.css */
+
+.formRow {
+  margin-bottom: 0.5em;
+}

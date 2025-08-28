@@ -1,0 +1,104 @@
+/* Import Roboto from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+:root {
+  --border-radius-default: 4px;
+  --border-radius-xl: 15px;
+  --color-accent: #cacfdd;
+  --color-background: #fff;
+  --color-border: #bbb;
+  --color-brand: #413ef7;
+  --color-text: #141925;
+  --color-text-light: #72787d;
+
+  --color-error: #d32f2f;
+  --color-error-light: #ef5350;
+  --color-error-dark: #c62828;
+  --color-error-contrast: #ffffff;
+
+  --width-input: 20rem;
+  --width-content: 30rem;
+  /* Added Roboto as global font variable */
+  --font-primary: "Roboto", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  accent-color: var(--color-brand);
+  font-size: 1rem; /* base 16px, easier to scale */
+  font-family: var(--font-primary);
+  background: var(--color-accent);
+}
+
+main {
+  padding: 1rem;
+}
+
+small {
+  font-weight: normal;
+  font-size: 0.65em;
+  color: var(--color-text-light);
+}
+
+fieldset {
+  border: none;
+  border-bottom: 1px solid var(--color-accent);
+  border-top: 1px solid var(--color-accent);
+  margin: 2rem 0;
+  /* max-width: var(--width-input); */
+  padding: 1rem 0;
+  width: 100%;
+}
+
+legend {
+  color: var(--color-text-light);
+}
+
+/* Tablet and above size */
+@media (min-width: 768px) {
+  body {
+    font-size: 1.05rem;
+  }
+
+  main {
+    padding: 2rem;
+  }
+}
+
+/* Laptop and above size */
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.125rem;
+  }
+
+  main {
+    padding: 2rem 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
+
+/* Desktop XL */
+@media (min-width: 1280px) {
+  body {
+    font-size: 1.2rem;
+    overflow: hidden;
+  }
+}

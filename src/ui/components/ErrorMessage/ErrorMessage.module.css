@@ -1,0 +1,17 @@
+.errorMessage {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #fdecea;
+  color: #b71c1c;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin: 0.5rem 0;
+}
+
+.icon {
+  flex-shrink: 0;
+  font-size: 1em;
+}

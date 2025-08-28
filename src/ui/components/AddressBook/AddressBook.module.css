@@ -1,0 +1,43 @@
+.addressBook {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.removeButton {
+  --color-brand: var(--color-accent);
+  margin-left: auto;
+}
+
+.item {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+}
+
+.item address {
+  font-size: 0.85em;
+}
+
+.item h3 {
+  margin: 0 0 0.5em;
+}
+
+.addressItem {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-xs) 0;
+}
+
+.personName {
+  margin: 0 0 var(--spacing-xs) 0;
+  font-size: var(--font-size-body1);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.wrapper {
+  height: 530px;
+  overflow: auto;
+}

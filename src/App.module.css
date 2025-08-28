@@ -1,0 +1,51 @@
+.error {
+  color: red;
+  padding: 0.5em 0;
+}
+
+.formRow {
+  margin-bottom: 0.5em;
+}
+
+.formWrapper {
+  overflow: auto;
+  height: 400px;
+  margin-bottom: 9px;
+}
+
+.spinnerContainer {
+  margin: 0 9rem;
+}
+
+/* Spinner inside button */
+.spinner {
+  border: 2px solid rgba(0, 0, 0, 0.1); /* light grey */
+  border-top: 2px solid var(--color-background); /* white or button text color */
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+  margin-right: 0.5em;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.container {
+  display: flex;
+  height: 100%;
+}
+
+@media (max-width: 1109px) {
+  .container {
+    display: block;
+  }
+}
